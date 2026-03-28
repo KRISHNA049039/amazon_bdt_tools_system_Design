@@ -1,0 +1,13 @@
+{
+  "name": "@bdp/andes",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/app.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest --run"
+  },
+  "dependencies": {
+    "@bdp/shared": "1.0.0"
+  }
+}

@@ -1,0 +1,13 @@
+export * from './types/index.js';
+export * from './errors/index.js';
+export { errorHandler } from './errors/middleware.js';
+export { EventBus, eventBus, EVENT_TYPES } from './events/event-bus.js';
+export type { EventHandler, EventType } from './events/event-bus.js';
+export { AuthService, authService } from './auth/index.js';
+export { SchemaRegistry, schemaRegistry } from './schema-registry/index.js';
+export { serialize, deserialize, deserializeWithVersion, validateAgainstSchema } from './serialization/index.js';
+export type { SerializedPayload } from './serialization/index.js';
+export { Logger, correlationMiddleware } from './observability/logger.js';
+export type { LogEntry } from './observability/logger.js';
+export { wireEventHandlers } from './events/cross-service-handlers.js';
+export type { ServiceRegistry } from './events/cross-service-handlers.js';
